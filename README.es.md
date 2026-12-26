@@ -2,7 +2,7 @@
 
 Cómo coger la recompilación estática de *Street Fighter EX2 Plus* (PlayStation, 1999,
 `SLUS-01105`) sobre [PSXRecomp](https://github.com/RetroPortingToolKit/psxrecomp) y hacerla
-correr **en una Xbox Series X en modo desarrollador**, como un paquete UWP que compilas y firmas
+correr **en una Xbox Series X o Series S en modo desarrollador**, como un paquete UWP que compilas y firmas
 tú.
 
 *(English: [README.md](README.md))*
@@ -13,13 +13,13 @@ suspende.
 
 ## En qué consola se probó
 
-**En una Xbox Series X**, en modo desarrollador. Las dos consolas en las que se construyó y se probó esto
-son Series X, así que es el único hardware al que se refiere cualquier cosa que se afirme aquí.
+**En una Xbox Series X y en una Xbox Series S**, las dos en modo desarrollador.
 
-**En una Series S no se ha probado nunca, ni una vez.** Es otra máquina: menos memoria disponible para un
-juego y una GPU más floja. Puede que funcione en una, puede que vaya más despacio, o puede que no
-arranque; nada de aquí se ha medido en ella. Si lo ejecutas en una Series S, lo que obtengas no es lo que
-dice este README, y ninguna de las cifras de aquí es una promesa sobre esa consola.
+- **Series X** — donde se construyó y se midió. Toda cifra de aquí que no nombre una consola sale de
+  esta.
+- **Series S** — jugado con mando en diciembre de 2026, y **va bien**: es el mismo paquete, sin cambiar
+  nada para esta consola. Se jugó en 16:9 y con los menús en español, los dos mods que se nombran más
+  abajo. Allí no se ha medido nada.
 
 ## Qué es este repositorio
 

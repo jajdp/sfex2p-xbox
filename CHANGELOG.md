@@ -2,6 +2,15 @@
 
 All notable changes to this port. Dates are `YYYY-MM-DD`.
 
+## [1.0.9] — 2026-12-26
+
+### Changed
+
+- **It has now been played on an Xbox Series S, and it runs well.** The README used to say that console
+  had never been tried, because it had not. It is the same package as on the Series X, with nothing
+  changed for it. It was played in 16:9 and with the menus in Spanish, and nothing was measured on
+  it. The recipe and the tools are the same as in 1.0.8.
+
 ## [1.0.8] — 2026-11-03
 
 ### Changed

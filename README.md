@@ -1,8 +1,8 @@
 # Street Fighter EX2 Plus on Xbox — the UWP port
 
 How to take the [PSXRecomp](https://github.com/RetroPortingToolKit/psxrecomp) static recompilation of
-*Street Fighter EX2 Plus* (PlayStation, 1999, `SLUS-01105`) and run it **on an Xbox Series X in Developer
-Mode**, as a UWP package you build and sign yourself.
+*Street Fighter EX2 Plus* (PlayStation, 1999, `SLUS-01105`) and run it **on an Xbox Series X or Series S in
+Developer Mode**, as a UWP package you build and sign yourself.
 
 *(Español: [README.es.md](README.es.md))*
 
@@ -12,13 +12,13 @@ console suspends it.
 
 ## Which console this was tested on
 
-**An Xbox Series X**, in Developer Mode. Both of the consoles this was built and tested on are Series X,
-so that is the only hardware anything claimed here covers.
+**An Xbox Series X and an Xbox Series S**, both in Developer Mode.
 
-**A Series S has never been tried — not once.** It is a different machine: less memory available to a
-game and a weaker GPU. This may work on one, it may run slower, or it may not start at all; nothing here
-has been measured on it. If you run it on a Series S, what you get is not what this README reports, and
-none of the numbers here are a promise about that console.
+- **Series X** — where it was built and measured. Any figure here that does not name a console comes
+  from this one.
+- **Series S** — played with a controller in December 2026, and **it runs well**: the same package, with
+  nothing changed for this console. It was played in 16:9 and with the menus in Spanish, the two mods
+  mentioned further down. Nothing was measured on it.
 
 ## What this repository is
 
