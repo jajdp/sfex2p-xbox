@@ -1,0 +1,58 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Street Fighter EX 2 Plus",
+  "wikidata": "Q3500238",
+  "system": "PS1",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-01105",
+    "sha1": "11fec42e8f588cac0f51461ea8a67969488f8f0b",
+    "crc32": "1da1e361",
+    "size": 447124608
+  },
+  "project": "Street Fighter EX2 Plus Recompiled for Xbox (UWP port)",
+  "status": "playable",
+  "targets": [
+    "Xbox Series"
+  ],
+  "toolchain": "Psxrecomp",
+  "approach": "UWP port of a static recompilation made with PSXRecomp.",
+  "started": "2026-10-03",
+  "maintainers": [
+    {
+      "name": "jajdp",
+      "link": "https://github.com/jajdp"
+    }
+  ],
+  "links": [
+    {
+      "label": "Original project",
+      "url": "https://github.com/strider973/Street-Fighter-EX2-Plus-Recompiled"
+    },
+    {
+      "label": "Recompiler",
+      "url": "https://github.com/RetroPortingToolKit/psxrecomp"
+    },
+    {
+      "label": "Mod: widescreen",
+      "url": "https://github.com/jajdp/sfex2p-widescreen"
+    },
+    {
+      "label": "Mod: menus in Spanish",
+      "url": "https://github.com/jajdp/sfex2p-es"
+    }
+  ],
+  "help": [
+    "Finish Arcade mode with every character and report how it went"
+  ],
+  "tags": [
+    "xbox",
+    "uwp",
+    "dev-mode",
+    "fighting",
+    "widescreen",
+    "60fps"
+  ],
+  "notes": "This is a port: the recompilation is by strider973, with PSXRecomp. This repository has what the Xbox needs, as a recipe to build it, with no executables. It is played with a controller on Series X and Series S, in 16:9 and at 60 FPS, and even if the console closes it in the background, it picks up where you left off. It also needs the PlayStation BIOS SCPH-1001. The widescreen and the menus in Spanish are two separate mods of ours. Still to check: the whole game."
+}
