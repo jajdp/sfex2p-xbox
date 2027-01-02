@@ -4,7 +4,7 @@ How to take the [PSXRecomp](https://github.com/RetroPortingToolKit/psxrecomp) st
 *Street Fighter EX2 Plus* (PlayStation, 1999, `SLUS-01105`) and run it **on an Xbox Series X or Series S in
 Developer Mode**, as a UWP package you build and sign yourself.
 
-*(Español: [README.es.md](README.es.md))*
+*(Español: [README.es.md](README.es.md))* · **[Something fails?](#something-fails)**
 
 It is not a theory: the game boots, goes through the BIOS and the Capcom presentation, reaches the title
 screen and plays with a controller, in 16:9, at **60 FPS**, and it comes back where you left it after the
@@ -92,6 +92,18 @@ log said in each case, is in **[`docs/HOW-IT-WORKS.md`](docs/HOW-IT-WORKS.md)**.
 Mods are not part of this port: the packer takes any of them with `-Mod`, pointing it at the
 mod's own package. This port was tested with two — a real 16:9 and the menus in Spanish — each
 built and distributed on its own.
+
+## Something fails?
+
+**[Tell us here](https://github.com/jajdp/sfex2p-xbox/issues/new/choose)**, whether it is the game or a step of the guide. The form asks for
+your version, where you play, how to repeat it and **one proof: the log, a picture or a video**. Without it we can only guess.
+
+- **The log**: `errores.txt` and `salida.txt`. Get them **before opening the game again**, because they start over. In the console's portal,
+  with the game closed, they are in **File explorer** → **LocalAppData** → the folder that starts with `SFEX2Plus-Recomp` → `LocalState` →
+  `PSXRecomp` → `SLUS-01105` → `logs`, and the icon under **Save** downloads them.
+- **A picture or a video**: one from your phone is fine. The portal takes pictures too, in **Media capture** → **Capture Screenshot**.
+
+If it works well for you, there is a form to say so too: it is what we know least about.
 
 ## Credits and license
 

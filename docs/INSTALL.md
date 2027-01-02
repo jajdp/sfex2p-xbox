@@ -438,3 +438,5 @@ Read those two logs. On a console they are the only thing you have.
 | Nothing is ever saved | `memcard_dir` is relative and resolves against the read-only install folder. `parche_uwp_escritura.py` re-anchors it; the log confirms `UWP — writable state directory = …` |
 | The game restarts after you go Home | Expected without `parche_uwp_reanudar.py`: Developer Mode terminates a suspended game. With it, the machine is saved every 10 seconds and restored on relaunch |
 | Fights below 60 FPS in 16:9 | The last two steps of the profile (`parche_wide_splice.py`, `parche_wide_bandas.py`) are what buy that back |
+
+If what happens to you is not in the table, [tell us](../README.md#something-fails).

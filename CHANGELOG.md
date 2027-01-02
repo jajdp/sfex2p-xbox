@@ -2,6 +2,16 @@
 
 All notable changes to this port. Dates are `YYYY-MM-DD`.
 
+## [1.0.10] — 2027-01-02
+
+Only the documentation changes. Coming from 1.0.9, there is nothing to do.
+
+### Added
+
+- **Where to tell us that something fails.** The README has a section for it, **Something fails?**, with the link to the form, which file
+  the log is and where to get it. The form asks for what it takes to find a fault: the version, where it happens, how to repeat it and one
+  proof.
+
 ## [1.0.9] — 2026-12-26
 
 ### Changed

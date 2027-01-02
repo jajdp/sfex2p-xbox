@@ -5,7 +5,7 @@ Cómo coger la recompilación estática de *Street Fighter EX2 Plus* (PlayStatio
 correr **en una Xbox Series X o Series S en modo desarrollador**, como un paquete UWP que compilas y firmas
 tú.
 
-*(English: [README.md](README.md))*
+*(English: [README.md](README.md))* · **[¿Algo falla?](#algo-falla)**
 
 No es teoría: el juego arranca, pasa por la BIOS y la presentación de Capcom, llega al título y
 se juega con mando, en 16:9, a **60 FPS**, y vuelve donde lo dejaste cuando la consola lo
@@ -95,6 +95,18 @@ con lo que decía el registro en cada caso, está en
 Los mods no son parte de este port: el empaquetador toma cualquiera de ellos con `-Mod`, apuntando
 al paquete del propio mod. Este port se probó con dos —un 16:9 de verdad y los menús en español—,
 cada uno construido y distribuido por su cuenta.
+
+## ¿Algo falla?
+
+**[Avísanos aquí](https://github.com/jajdp/sfex2p-xbox/issues/new/choose)**, tanto si es el juego como si es un paso de la guía. El
+formulario pide tu versión, dónde juegas, cómo se repite y **una prueba: el registro, una foto o un vídeo**. Sin ella solo podemos adivinar.
+
+- **El registro**: `errores.txt` y `salida.txt`. Bájalos **antes de volver a abrir el juego**, porque empiezan de nuevo. En el portal de la
+  consola, con el juego cerrado, están en **File explorer** → **LocalAppData** → la carpeta que empieza por `SFEX2Plus-Recomp` →
+  `LocalState` → `PSXRecomp` → `SLUS-01105` → `logs`, y se bajan con el icono de la columna **Save**.
+- **Una foto o un vídeo**: con el móvil vale. El portal también hace fotos, en **Media capture** → **Capture Screenshot**.
+
+Si te va bien, también hay un formulario para decirlo: es lo que menos sabemos.
 
 ## Créditos y licencia
 

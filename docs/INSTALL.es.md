@@ -447,3 +447,5 @@ Lee esos dos registros. En una consola son lo único que tienes.
 | No guarda nada | `memcard_dir` es una ruta relativa y se resuelve contra la carpeta de instalación, que es de solo lectura. `parche_uwp_escritura.py` la vuelve a anclar; el registro lo confirma con `UWP — writable state directory = …` |
 | El juego empieza de cero al volver de Home | Es lo normal sin `parche_uwp_reanudar.py`: el modo desarrollador termina un juego suspendido. Con él, la máquina se guarda cada 10 segundos y se restaura al relanzar |
 | Las peleas bajan de 60 FPS en 16:9 | Los dos últimos pasos del perfil (`parche_wide_splice.py` y `parche_wide_bandas.py`) son los que recuperan eso |
+
+Si lo que te pasa no está en la tabla, [avísanos](../README.es.md#algo-falla).
